@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block content %}
+<h3>Gestión de usuarios</h3>
+<table class="table">
+  <thead><tr><th>Nombre</th><th>Email</th><th>Rol</th></tr></thead>
+  <tbody>
+    {% for u in users %}
+    <tr><td>{{ u.name }}</td><td>{{ u.email }}</td><td>{{ u.role }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
