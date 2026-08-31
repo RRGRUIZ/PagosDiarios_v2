@@ -1,0 +1,34 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="container">
+  <h3>Nuevo cliente</h3>
+  <form method="POST">
+    <div class="mb-3">
+      <label class="form-label">Nombre</label>
+      <input type="text" name="nombre" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Teléfono</label>
+      <input type="text" name="telefono" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Correo</label>
+      <input type="email" name="correo" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Monto (COP)</label>
+      <input type="number" step="0.01" name="monto" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Días</label>
+      <input type="number" name="dias" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Tasa (%)</label>
+      <input type="number" step="0.01" name="tasa" class="form-control" value="20">
+    </div>
+    <button type="submit" class="btn btn-primary">Guardar cliente</button>
+    <a href="{{ url_for('employee.clientes') }}" class="btn btn-secondary">Cancelar</a>
+  </form>
+</div>
+{% endblock %}

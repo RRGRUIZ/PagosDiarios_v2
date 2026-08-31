@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.4s, color 0.4s;
+  min-height: 100vh;
+}
+
+/* ====== TEMAS ====== */
+body.dark-theme {
+  background: radial-gradient(circle at top, #0b0b0b 0%, #000 100%);
+  color: #eee;
+}
+
+body.light-theme {
+  background: #f8f9fa;
+  color: #111;
+}
+
+/* ====== NAVBAR ====== */
+.bg-gradient-gamer {
+  background: linear-gradient(90deg, #000428 0%, #004e92 50%, #000 100%);
+}
+
+.navbar-brand {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  color: #d08bff !important;
+  text-shadow: 0 0 6px #c084fc, 0 0 15px #9333ea;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #fff !important;
+  text-shadow: 0 0 12px #c084fc, 0 0 25px #7e22ce;
+}
+
+/* ====== BOTONES ====== */
+.btn-outline-light {
+  border: 1px solid rgba(255,255,255,0.4);
+  color: #fff;
+  transition: all 0.3s;
+}
+
+.btn-outline-light:hover {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+/* BOTÓN NEÓN DE USUARIO */
+.btn-neon {
+  background: #111;
+  color: #a855f7;
+  border: 1px solid #9333ea;
+  transition: all 0.3s ease;
+}
+.btn-neon:hover {
+  color: #fff;
+  box-shadow: 0 0 8px #a855f7, 0 0 15px #9333ea;
+}
+
+/* ====== BUSCADOR ====== */
+.navbar .form-control {
+  background: #fff !important;
+  color: #000 !important;
+  border-radius: 4px !important;
+  border: 1px solid #ccc !important;
+  padding: 6px 10px;
+  box-shadow: none;
+}
+
+.navbar .form-control:focus {
+  border-color: #9333ea !important;
+  box-shadow: 0 0 8px rgba(147, 51, 234, 0.5);
+}
+
+.navbar .btn {
+  background: #f8f9fa !important;
+  color: #000 !important;
+  border-radius: 4px !important;
+}
+.navbar .btn:hover {
+  background: #9333ea !important;
+  color: #fff !important;
+}
+
+/* ====== ALERTAS ====== */
+.alert-gamer {
+  background: rgba(147,51,234,0.1);
+  border-left: 4px solid #a855f7;
+  color: #c084fc;
+  border-radius: 6px;
+}
+
+/* ====== TABLAS ====== */
+.table-dark {
+  background: #121212;
+  color: #ddd;
+}
+.table-dark th {
+  background: #1a1a1a;
+  color: #a855f7;
+}
+
+/* ====== TRANSICIONES ====== */
+a, button {
+  transition: all 0.3s ease;
+}

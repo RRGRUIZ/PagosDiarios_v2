@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="row">
+  <div class="col-md-4">
+    <div class="card p-3">
+      <h5>Total clientes</h5>
+      <p class="display-6">{{ total_clientes }}</p>
+    </div>
+  </div>
+  <div class="col-md-8">
+    <div class="card p-3">
+      <h5>Total prestado (COP)</h5>
+      <p class="display-6">{{ '%.2f'|format(total_prestado) }}</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

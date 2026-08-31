@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+{% block content %}
+<h3>Buscar: {{ q }}</h3>
+{% if results %}
+<table class="table">
+  <thead><tr><th>Nombre</th><th>Teléfono</th><th>Correo</th></tr></thead>
+  <tbody>
+    {% for r in results %}
+    <tr><td>{{ r.nombre }}</td><td>{{ r.telefono }}</td><td>{{ r.correo }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+  <p class="text-muted">Sin resultados</p>
+{% endif %}
+{% endblock %}
